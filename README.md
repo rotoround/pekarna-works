@@ -34,3 +34,6 @@ Reference: https://docs.github.com/en/pages/configuring-a-custom-domain-for-your
 - Open Graph preview: `og-pekarna.jpg`, 1200 × 630.
 
 No rights to the photographs are granted by publishing this repository.
+
+- Accent: `#a9bec7`; dark banner text preserves contrast.
+- Owner-supplied macro and micro axonometries appear in the Layout section. Lossless WebP images preserve fine linework; each drawing links to its full-resolution version.
